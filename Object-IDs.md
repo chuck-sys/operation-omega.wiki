@@ -1,0 +1,1 @@
+Object IDs will be all lowercase, no spaces.
