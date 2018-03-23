@@ -1,6 +1,6 @@
 Scripts are formatted in `json` format, as the follows:
 
-```json
+```js
 {
     "objectID": {
         "type": "linear",
@@ -14,3 +14,7 @@ Scripts are formatted in `json` format, as the follows:
 ```
 
 Where:
+
+Name     | Description | Type
+---------|-------------|--------
+objectID | Name of object as it appears in Unity | `string`
