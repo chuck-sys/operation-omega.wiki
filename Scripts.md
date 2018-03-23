@@ -17,4 +17,7 @@ Where:
 
 Name     | Description | Type
 ---------|-------------|--------
-objectID | Name of object as it appears in Unity | `string`
+`objectID` | Name of object as it appears in Unity | `string`
+`type` | Type of dialog | `linear` or `binary`
+`effect` | Effects of dialog - either no effect, or progresses story | `none` or `<scene>` where `<scene>` is the name of the next scene
+`dialog` | An array of `line`s that are scrolled manually by the user | `[string]`
